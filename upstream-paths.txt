@@ -1,0 +1,16 @@
+lean/OAI/Analysis/AffineBernstein
+lean/OAI/Computability/BinPacking
+lean/OAI/Computability/BorderVNP
+lean/OAI/Computability/FiniteCompiler
+lean/OAI/Computability/QuantumFactoring
+lean/OAI/Computability/RationalHitting
+lean/OAI/Computability/VPVNP
+lean/OAI/Geometry/HyperbolicGroups
+lean/OAI/Geometry/IntegralFillings/Geometry
+lean/OAI/LinearAlgebra/FiniteFourier
+lean/OAI/LinearAlgebra/MatrixMultiplication
+lean/OAI/LinearAlgebra/SpectralBooks
+lean/OAI/LinearAlgebra/TensorSpectrum
+lean/OAI/Probability/Perceptron
+lean/OAI/Probability/SpanningForest
+lean/patches
